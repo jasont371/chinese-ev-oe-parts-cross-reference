@@ -1,0 +1,97 @@
+{
+  "maintainer": "Chinese Car Aftermarket",
+  "guide_url": "https://chinesecaraftermarket.com/guides/byd-ev-diagnostic-scanner-compatibility-matrix/",
+  "updated": "2026-12-31",
+  "items": [
+    {
+      "tool_name": "2026 LAUNCH X431 PRO3S+ EV V2.0 Full-System Diagnostic Tool (J2534 & Battery Test)",
+      "catalog_sku": "PB-ALI-1601920750974",
+      "trial_moq": "1 piece",
+      "reference_url": "https://chinesecaraftermarket.com/product/ev-diagnostic-2026-launch-x431-pro3s/"
+    },
+    {
+      "tool_name": "BEC2440 24-Channel 40A EV Battery Balancer, IR Tester & Cell Capacity Repair Unit",
+      "catalog_sku": "PB-ALI-1602026869036",
+      "trial_moq": "1 piece",
+      "reference_url": "https://chinesecaraftermarket.com/product/ev-diagnostic-bec2440-channel-battery-balancer/"
+    },
+    {
+      "tool_name": "DK DT50W25 Automatic Lithium-Ion EV Cell Grading Machine (5V 10A Capacity Tester)",
+      "catalog_sku": "PB-ALI-1601688948291",
+      "trial_moq": "1 piece",
+      "reference_url": "https://chinesecaraftermarket.com/product/ev-diagnostic-dk-dt50w25-cell-grading/"
+    },
+    {
+      "tool_name": "EVB648 48-Channel High-Voltage EV Battery Tester & Cell Balancer (90–264V AC)",
+      "catalog_sku": "PB-ALI-1601832656080",
+      "trial_moq": "1 piece",
+      "reference_url": "https://chinesecaraftermarket.com/product/ev-diagnostic-evb648-channel-battery-tester/"
+    },
+    {
+      "tool_name": "LAUNCH CRP919 EV 43+ Service Function Fault Scanner & Battery Tester for EVs",
+      "catalog_sku": "PB-ALI-1601634138969",
+      "trial_moq": "1 piece",
+      "reference_url": "https://chinesecaraftermarket.com/product/ev-diagnostic-launch-crp919-service-function/"
+    },
+    {
+      "tool_name": "LAUNCH CRP919 EV Full-System Diagnostic Scanner & Code Reader (Tesla / BYD / EVs)",
+      "catalog_sku": "PB-ALI-1601784825291",
+      "trial_moq": "1 set",
+      "reference_url": "https://chinesecaraftermarket.com/product/ev-diagnostic-launch-crp919-scanner-tesla/"
+    },
+    {
+      "tool_name": "LAUNCH EVB624 EV Battery Pack Tester & Wireless Cell Equalizer (1-Chg / 6-Dischg)",
+      "catalog_sku": "PB-ALI-1601692146447",
+      "trial_moq": "1 set",
+      "reference_url": "https://chinesecaraftermarket.com/product/ev-diagnostic-launch-evb624-battery-tester/"
+    },
+    {
+      "tool_name": "LAUNCH X431 CRP919 EV Full-System OBD2 Diagnostic Scanner for Tesla & BYD",
+      "catalog_sku": "PB-ALI-1601980157642",
+      "trial_moq": "1 piece",
+      "reference_url": "https://chinesecaraftermarket.com/product/ev-diagnostic-launch-x431crp919-professional-scanner/"
+    },
+    {
+      "tool_name": "LAUNCH X431 EV Diagnostics Upgrade Kit & Activation Card (Battery Pack Adapters)",
+      "catalog_sku": "PB-ALI-1600954603554",
+      "trial_moq": "1 piece",
+      "reference_url": "https://chinesecaraftermarket.com/product/ev-diagnostic-launch-x431-diagnose-upgrade/"
+    },
+    {
+      "tool_name": "LAUNCH X431 PRO3S+ EV All-System Diagnostic Scanner & Battery Pack Tester (ECU Coding)",
+      "catalog_sku": "PB-ALI-1601772832485",
+      "trial_moq": "1 set",
+      "reference_url": "https://chinesecaraftermarket.com/product/ev-diagnostic-launch-x431-pro3s-energy/"
+    },
+    {
+      "tool_name": "LAUNCH X431 PRO3S+ V2 EV Diagnostic Tool (Bidirectional Control & ECU Coding)",
+      "catalog_sku": "PB-ALI-1601772528015",
+      "trial_moq": "1 set",
+      "reference_url": "https://chinesecaraftermarket.com/product/ev-diagnostic-launch-x431-pro3s-v2/"
+    },
+    {
+      "tool_name": "PULLBOX X901 Self-Locking Constant-Force EV Charging Cable Balancer (DC GB/T)",
+      "catalog_sku": "PB-ALI-1601042845696",
+      "trial_moq": "2 pieces",
+      "reference_url": "https://chinesecaraftermarket.com/product/ev-charger-pullbox-x901-self-locking/"
+    },
+    {
+      "tool_name": "XTOOL D5 Auto Diagnostic Scanner for BYD (Code Reader & Injector Coding)",
+      "catalog_sku": "PB-ALI-1601887922856",
+      "trial_moq": "1 piece",
+      "reference_url": "https://chinesecaraftermarket.com/product/ev-diagnostic-xtool-d5-machine-byd/"
+    },
+    {
+      "tool_name": "XTOOL E2 PRO Full-System EV Diagnostic Scanner (SOC, SOH & HV Fault Codes)",
+      "catalog_sku": "PB-ALI-1601880062985",
+      "trial_moq": "1 set",
+      "reference_url": "https://chinesecaraftermarket.com/product/ev-diagnostic-xtool-e2-pro-full/"
+    },
+    {
+      "tool_name": "Z5 EV OBDII Diagnostic Tool & 12V Code Reader for Tesla & BYD (Large Screen)",
+      "catalog_sku": "PB-ALI-1601722892765",
+      "trial_moq": "1 piece",
+      "reference_url": "https://chinesecaraftermarket.com/product/ev-diagnostic-z5-energy-obdii-diagnostics/"
+    }
+  ]
+}

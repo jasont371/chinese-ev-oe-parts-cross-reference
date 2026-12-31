@@ -1,0 +1,891 @@
+{
+  "maintainer": "Chinese Car Aftermarket",
+  "website": "https://chinesecaraftermarket.com/",
+  "updated": "2026-12-31",
+  "sku_count": 98,
+  "unique_oe_codes": 119,
+  "items": [
+    {
+      "oe_number": "16643529-00, 13269246-00",
+      "model": "Atto 3",
+      "system": "Braking Parts",
+      "part_name": "Front Brake Pad Set (OE 16643529-00) for BYD Atto 3",
+      "catalog_sku": "PB-ALI-1601979942850",
+      "trial_moq": "5 pieces",
+      "reference_url": "https://chinesecaraftermarket.com/product/byd-atto-3-front-brake-pads-16643529-00/"
+    },
+    {
+      "oe_number": "SC2E-3501003C, 17695690-00",
+      "model": "Atto 3",
+      "system": "Braking Parts",
+      "part_name": "Front Brake Pad Set (OE SC2E-3501003C) for BYD Atto 3",
+      "catalog_sku": "PB-ALI-1601735224080",
+      "trial_moq": "1 piece",
+      "reference_url": "https://chinesecaraftermarket.com/product/byd-atto-3-front-brake-pads-sc2e-3501003c/"
+    },
+    {
+      "oe_number": "EM2E-8121211E",
+      "model": "Atto 3",
+      "system": "Filters",
+      "part_name": "OEM-Spec Cabin Air Conditioning Filter (OE EM2E-8121211E) for BYD Atto 3",
+      "catalog_sku": "PB-ALI-1601792885464",
+      "trial_moq": "10 pieces",
+      "reference_url": "https://chinesecaraftermarket.com/product/byd-atto-3-cabin-filter-em2e-8121211e/"
+    },
+    {
+      "oe_number": "11329922-00",
+      "model": "Atto 3",
+      "system": "Interior Accessories",
+      "part_name": "Dashboard Air Conditioning Vent Assembly (11329922-00) for BYD Atto 3",
+      "catalog_sku": "PB-ALI-1601717632337",
+      "trial_moq": "1 piece",
+      "reference_url": "https://chinesecaraftermarket.com/product/byd-atto-3-dashboard-air-conditioning-vent-11329922-00/"
+    },
+    {
+      "oe_number": "SC2E-4121020, 13182743-00",
+      "model": "Atto 3",
+      "system": "Lighting Parts",
+      "part_name": "Right LED Projector Headlight Assembly (SC2E-4121020) for BYD Atto 3",
+      "catalog_sku": "PB-ALI-1602019904158",
+      "trial_moq": "1 piece",
+      "reference_url": "https://chinesecaraftermarket.com/product/byd-atto-3-right-led-projector-headlight-sc2e-4121020/"
+    },
+    {
+      "oe_number": "SC2E-4133010, SC2E-4133020",
+      "model": "Atto 3",
+      "system": "Lighting Parts",
+      "part_name": "LED Tail Light Assembly (SC2E-4133010 / SC2E-4133020) for BYD Atto 3",
+      "catalog_sku": "PB-ALI-1601922521210",
+      "trial_moq": "1 piece",
+      "reference_url": "https://chinesecaraftermarket.com/product/byd-atto-3-led-tail-light-sc2e-4133010/"
+    },
+    {
+      "oe_number": "SC2E-2904010",
+      "model": "Atto 3",
+      "system": "Suspension Parts",
+      "part_name": "Front Lower Suspension Control Arm Assembly (OE SC2E-2904010) for BYD Atto 3",
+      "catalog_sku": "PB-ALI-1602003865500",
+      "trial_moq": "1 piece",
+      "reference_url": "https://chinesecaraftermarket.com/product/byd-atto-3-front-lower-suspension-sc2e-2904010/"
+    },
+    {
+      "oe_number": "SC2E-2904020",
+      "model": "Atto 3",
+      "system": "Suspension Parts",
+      "part_name": "Front Lower Suspension Control Arm Assembly (OE SC2E-2904020) for BYD Atto 3",
+      "catalog_sku": "PB-ALI-1601993681857",
+      "trial_moq": "1 piece",
+      "reference_url": "https://chinesecaraftermarket.com/product/byd-atto-3-front-lower-suspension-sc2e-2904020/"
+    },
+    {
+      "oe_number": "SC2E-2914080, 12740272-00",
+      "model": "Atto 3",
+      "system": "Suspension Parts",
+      "part_name": "Suspension Control Arm Assembly (OE SC2E-2914080) for BYD Atto 3",
+      "catalog_sku": "PB-ALI-1601241830806",
+      "trial_moq": "2 pieces",
+      "reference_url": "https://chinesecaraftermarket.com/product/byd-atto-3-suspension-control-arm-sc2e-2914080/"
+    },
+    {
+      "oe_number": "SC2E2914110",
+      "model": "Atto 3",
+      "system": "Suspension Parts",
+      "part_name": "Upper Suspension Control Arm Assembly (OE SC2E2914110) for BYD Atto 3",
+      "catalog_sku": "PB-ALI-1601904440517",
+      "trial_moq": "10 pieces",
+      "reference_url": "https://chinesecaraftermarket.com/product/byd-atto-3-upper-suspension-control-arm-sc2e2914110/"
+    },
+    {
+      "oe_number": "SC2EE-2905100-D1",
+      "model": "Atto 3",
+      "system": "Suspension Parts",
+      "part_name": "Front Shock Absorber Assembly (SC2EE-2905100-D1) for BYD Atto 3",
+      "catalog_sku": "PB-ALI-1601679340571",
+      "trial_moq": "1 piece",
+      "reference_url": "https://chinesecaraftermarket.com/product/byd-atto-3-front-shock-absorber-sc2ee-2905100-d1/"
+    },
+    {
+      "oe_number": "SC2EE-2905700",
+      "model": "Atto 3",
+      "system": "Suspension Parts",
+      "part_name": "Front Lower Suspension Control Arm Assembly (OE SC2EE-2905700) for BYD Atto 3",
+      "catalog_sku": "PB-ALI-1601060064273",
+      "trial_moq": "2 pieces",
+      "reference_url": "https://chinesecaraftermarket.com/product/byd-atto-3-front-lower-suspension-sc2ee-2905700/"
+    },
+    {
+      "oe_number": "SC2EM-2904500, 13457772-00",
+      "model": "Atto 3",
+      "system": "Suspension Parts",
+      "part_name": "Front Lower Suspension Control Arm Assembly (OE SC2EM-2904500) for BYD Atto 3",
+      "catalog_sku": "PB-ALI-10000047276009",
+      "trial_moq": "10 pieces",
+      "reference_url": "https://chinesecaraftermarket.com/product/byd-atto-3-front-lower-suspension-sc2em-2904500/"
+    },
+    {
+      "oe_number": "4048046400",
+      "model": "Coolray",
+      "system": "Braking Parts",
+      "part_name": "Front Brake Pad Set (OE 4048046400) for Geely Coolray",
+      "catalog_sku": "PB-ALI-1600405240553",
+      "trial_moq": "300 sets",
+      "reference_url": "https://chinesecaraftermarket.com/product/geely-coolray-front-brake-pads-4048046400/"
+    },
+    {
+      "oe_number": "4048046400",
+      "model": "Coolray",
+      "system": "Braking Parts",
+      "part_name": "Front Ceramic Brake Pad Set (OE 4048046400) for Geely Coolray",
+      "catalog_sku": "PB-ALI-1601882923029",
+      "trial_moq": "5 sets",
+      "reference_url": "https://chinesecaraftermarket.com/product/geely-coolray-front-ceramic-brake-pads-4048046400/"
+    },
+    {
+      "oe_number": "4048046400, 35011004913",
+      "model": "Coolray",
+      "system": "Braking Parts",
+      "part_name": "Front & Rear Brake Pad Set (OE 4048046400) for Geely Coolray",
+      "catalog_sku": "PB-ALI-1601773636635",
+      "trial_moq": "100 sets",
+      "reference_url": "https://chinesecaraftermarket.com/product/geely-coolray-front-rear-brake-pads-4048046400/"
+    },
+    {
+      "oe_number": "4048046400, 4050043100",
+      "model": "Coolray",
+      "system": "Braking Parts",
+      "part_name": "Front & Rear Brake Disc Rotor and Pad Service Kit (OE 4048046400) for Geely Coolray",
+      "catalog_sku": "PB-ALI-1601520245803",
+      "trial_moq": "4 boxes",
+      "reference_url": "https://chinesecaraftermarket.com/product/geely-coolray-front-rear-brake-disc-rotor-4048046400/"
+    },
+    {
+      "oe_number": "4048102700, 8894490939",
+      "model": "Coolray",
+      "system": "Braking Parts",
+      "part_name": "Front Brake Pad Set (OE 4048102700) for Geely Coolray",
+      "catalog_sku": "PB-ALI-1601699121535",
+      "trial_moq": "20 sets",
+      "reference_url": "https://chinesecaraftermarket.com/product/geely-coolray-front-brake-pads-4048102700/"
+    },
+    {
+      "oe_number": "4050042300",
+      "model": "Coolray",
+      "system": "Braking Parts",
+      "part_name": "Front & Rear Brake Disc Rotor and Pad Service Kit (OE 4050042300) for Geely Coolray",
+      "catalog_sku": "PB-ALI-1601060186651",
+      "trial_moq": "50 boxes",
+      "reference_url": "https://chinesecaraftermarket.com/product/geely-coolray-front-rear-brake-disc-rotor-4050042300/"
+    },
+    {
+      "oe_number": "4050043100, 4050076500, 4114305070, 6600137088",
+      "model": "Coolray",
+      "system": "Braking Parts",
+      "part_name": "Front & Rear Brake Pad Set (OE 4050043100) for Geely Coolray",
+      "catalog_sku": "PB-ALI-1601774056705",
+      "trial_moq": "100 sets",
+      "reference_url": "https://chinesecaraftermarket.com/product/geely-coolray-front-rear-brake-pads-4050043100/"
+    },
+    {
+      "oe_number": "4050076500, 4048046400",
+      "model": "Coolray",
+      "system": "Braking Parts",
+      "part_name": "Front & Rear Brake Disc Rotor and Pad Service Kit (OE 4050076500) for Geely Coolray",
+      "catalog_sku": "PB-ALI-1600968519718",
+      "trial_moq": "50 boxes",
+      "reference_url": "https://chinesecaraftermarket.com/product/geely-coolray-front-rear-brake-disc-rotor-4050076500/"
+    },
+    {
+      "oe_number": "8010075300, 6600153051",
+      "model": "Coolray",
+      "system": "Cooling & HVAC Parts",
+      "part_name": "OEM-Spec A/C Air Conditioning Condenser (OE 8010075300 / 6600153051) for Geely Coolray",
+      "catalog_sku": "PB-ALI-1601810889391",
+      "trial_moq": "1 piece",
+      "reference_url": "https://chinesecaraftermarket.com/product/geely-coolray-c-ac-condenser-8010075300/"
+    },
+    {
+      "oe_number": "5032069100C15",
+      "model": "Coolray",
+      "system": "Exterior & Body Parts",
+      "part_name": "Front Engine Bonnet / Hood Panel (OE 5032069100C15) for Geely Coolray",
+      "catalog_sku": "PB-ALI-1601944277768",
+      "trial_moq": "1 piece",
+      "reference_url": "https://chinesecaraftermarket.com/product/geely-coolray-front-engine-bonnet-hood-5032069100c15/"
+    },
+    {
+      "oe_number": "6010208400",
+      "model": "Coolray",
+      "system": "Exterior & Body Parts",
+      "part_name": "Front Bumper Decorative Trim Panel (OE 6010208400) for Geely Coolray",
+      "catalog_sku": "PB-ALI-1601618306428",
+      "trial_moq": "1 piece",
+      "reference_url": "https://chinesecaraftermarket.com/product/geely-coolray-front-bumper-decorative-trim-6010208400/"
+    },
+    {
+      "oe_number": "6013025000",
+      "model": "Coolray",
+      "system": "Exterior & Body Parts",
+      "part_name": "6013025000 High Version ABS New Gloss Black Front Grille 2019- with for Geely Coolray",
+      "catalog_sku": "PB-ALI-1601993355758",
+      "trial_moq": "10 pieces",
+      "reference_url": "https://chinesecaraftermarket.com/product/geely-coolray-high-abs-front-grille-6013025000/"
+    },
+    {
+      "oe_number": "6073130500R17, 8891299554R17",
+      "model": "Coolray",
+      "system": "Exterior & Body Parts",
+      "part_name": "Auto Parts Rear Door Tail Wing 6073130500R17/8891299554R17 Rear Spoiler for Geely Coolray",
+      "catalog_sku": "PB-ALI-1601810921305",
+      "trial_moq": "1 piece",
+      "reference_url": "https://chinesecaraftermarket.com/product/geely-coolray-rear-door-tail-wing-6073130500r17/"
+    },
+    {
+      "oe_number": "6073593900",
+      "model": "Coolray",
+      "system": "Exterior & Body Parts",
+      "part_name": "Rear Spoiler Assembly 6073593900 Trunk Wing Direct Replacement Durable for Geely Coolray",
+      "catalog_sku": "PB-ALI-1601948937352",
+      "trial_moq": "1 piece",
+      "reference_url": "https://chinesecaraftermarket.com/product/geely-coolray-rear-spoiler-assembly-trunk-6073593900/"
+    },
+    {
+      "oe_number": "6608261800",
+      "model": "Coolray",
+      "system": "Exterior & Body Parts",
+      "part_name": "Right Side Rearview Mirror Assembly (OE 6608261800) for Geely Coolray",
+      "catalog_sku": "PB-ALI-1601984775530",
+      "trial_moq": "1 set",
+      "reference_url": "https://chinesecaraftermarket.com/product/geely-coolray-right-side-mirror-6608261800/"
+    },
+    {
+      "oe_number": "1016056847",
+      "model": "Coolray",
+      "system": "Filters",
+      "part_name": "OEM-Spec Engine Oil Filter Cartridge (OE 1016056847) for Geely Coolray",
+      "catalog_sku": "PB-ALI-1601910621099",
+      "trial_moq": "1 piece",
+      "reference_url": "https://chinesecaraftermarket.com/product/geely-coolray-engine-oil-filter-1016056847/"
+    },
+    {
+      "oe_number": "1016056847",
+      "model": "Coolray",
+      "system": "Filters",
+      "part_name": "Engine Oil Filter Element (OE 1016056847) for Geely Coolray",
+      "catalog_sku": "PB-ALI-1601935255040",
+      "trial_moq": "1 piece",
+      "reference_url": "https://chinesecaraftermarket.com/product/geely-coolray-oil-filter-1016056847/"
+    },
+    {
+      "oe_number": "1056028700",
+      "model": "Coolray",
+      "system": "Filters",
+      "part_name": "Engine Oil Filter (OE 1056028700) for Geely Coolray",
+      "catalog_sku": "PB-ALI-1601910574697",
+      "trial_moq": "1 piece",
+      "reference_url": "https://chinesecaraftermarket.com/product/geely-coolray-oil-filter-1056028700/"
+    },
+    {
+      "oe_number": "458952112",
+      "model": "Coolray",
+      "system": "Filters",
+      "part_name": "OEM-Spec Cabin Air Conditioning Filter (OE 458952112) for Geely Coolray",
+      "catalog_sku": "PB-ALI-1601927373362",
+      "trial_moq": "1 piece",
+      "reference_url": "https://chinesecaraftermarket.com/product/geely-coolray-cabin-filter-458952112/"
+    },
+    {
+      "oe_number": "5501660108",
+      "model": "Coolray",
+      "system": "Filters",
+      "part_name": "Engine Oil Filter Element (OE 5501660108) for Geely Coolray 1.5T",
+      "catalog_sku": "PB-ALI-1601921678983",
+      "trial_moq": "5 pieces",
+      "reference_url": "https://chinesecaraftermarket.com/product/geely-coolray-oil-filter-5501660108/"
+    },
+    {
+      "oe_number": "5501660108, 1056022300",
+      "model": "Coolray",
+      "system": "Filters",
+      "part_name": "SX11 Engine Oil Filter (OE 5501660108 / 1056022300) for Geely Coolray",
+      "catalog_sku": "PB-ALI-1601507651227",
+      "trial_moq": "10 pieces",
+      "reference_url": "https://chinesecaraftermarket.com/product/geely-coolray-oil-filter-1056022300/"
+    },
+    {
+      "oe_number": "6600131687",
+      "model": "Coolray",
+      "system": "Filters",
+      "part_name": "PM2.5 Fine-Particle Cabin Air Conditioning Filter (OE 6600131687) for Geely Coolray",
+      "catalog_sku": "PB-ALI-1601810918292",
+      "trial_moq": "12 pieces",
+      "reference_url": "https://chinesecaraftermarket.com/product/geely-coolray-pm2-fine-particle-6600131687/"
+    },
+    {
+      "oe_number": "710800300050",
+      "model": "Coolray",
+      "system": "Filters",
+      "part_name": "OEM-Spec Cabin Air Conditioning Filter (OE 710800300050) for Geely Coolray",
+      "catalog_sku": "PB-ALI-1601630199016",
+      "trial_moq": "100 pieces",
+      "reference_url": "https://chinesecaraftermarket.com/product/geely-coolray-cabin-filter-710800300050/"
+    },
+    {
+      "oe_number": "8022020800, 8022019700, 6600137386, 8891352016",
+      "model": "Coolray",
+      "system": "Filters",
+      "part_name": "OEM-Spec Cabin Air Conditioning Filter (OE 8022020800) for Geely Coolray",
+      "catalog_sku": "PB-ALI-1601191654038",
+      "trial_moq": "20 pieces",
+      "reference_url": "https://chinesecaraftermarket.com/product/geely-coolray-cabin-filter-8022020800/"
+    },
+    {
+      "oe_number": "8025530000",
+      "model": "Coolray",
+      "system": "Filters",
+      "part_name": "Washable Reusable Fragrance Cabin Air Filter (OE 8025530000) for Geely Coolray",
+      "catalog_sku": "PB-ALI-1601833278954",
+      "trial_moq": "10 pieces",
+      "reference_url": "https://chinesecaraftermarket.com/product/geely-coolray-washable-reusable-fragrance-8025530000/"
+    },
+    {
+      "oe_number": "8025530000",
+      "model": "Coolray",
+      "system": "Filters",
+      "part_name": "Activated Carbon Cabin A/C Air Filter (OE 8025530000) for Geely Coolray",
+      "catalog_sku": "PB-ALI-1601987432404",
+      "trial_moq": "100 pieces",
+      "reference_url": "https://chinesecaraftermarket.com/product/geely-coolray-activated-carbon-cabin-c-8025530000/"
+    },
+    {
+      "oe_number": "8025530000, 8022020800, 8891352016, 8022019700",
+      "model": "Coolray",
+      "system": "Filters",
+      "part_name": "OEM-Spec Cabin Air Conditioning Filter (OE 8025530000) for Geely Coolray",
+      "catalog_sku": "PB-ALI-1600849219884",
+      "trial_moq": "1000 pieces",
+      "reference_url": "https://chinesecaraftermarket.com/product/geely-coolray-cabin-filter-8025530000/"
+    },
+    {
+      "oe_number": "ES3018",
+      "model": "Coolray",
+      "system": "Filters",
+      "part_name": "Washable High-Flow Performance Panel Air Filter (OE ES3018) for Geely Coolray",
+      "catalog_sku": "PB-ALI-1601869572103",
+      "trial_moq": "5 pieces",
+      "reference_url": "https://chinesecaraftermarket.com/product/geely-coolray-washable-high-flow-performance-es3018/"
+    },
+    {
+      "oe_number": "7045065900",
+      "model": "Coolray",
+      "system": "Interior Accessories",
+      "part_name": "Power Side Mirror Control Switch (OE 7045065900) for Geely Coolray",
+      "catalog_sku": "PB-ALI-1601893512998",
+      "trial_moq": "1 piece",
+      "reference_url": "https://chinesecaraftermarket.com/product/geely-coolray-power-side-mirror-control-7045065900/"
+    },
+    {
+      "oe_number": "7072004300",
+      "model": "Coolray",
+      "system": "Interior Accessories",
+      "part_name": "Genuine-Spec Door Audio Speaker Assembly (OE 7072004300) for Geely Coolray",
+      "catalog_sku": "PB-ALI-1601208213842",
+      "trial_moq": "2 pieces",
+      "reference_url": "https://chinesecaraftermarket.com/product/geely-coolray-door-audio-speaker-7072004300/"
+    },
+    {
+      "oe_number": "7051022900",
+      "model": "Coolray",
+      "system": "Lighting Parts",
+      "part_name": "Left Front Combination LED Headlight Assembly (OE 7051022900) for Geely Coolray",
+      "catalog_sku": "PB-ALI-1601906333499",
+      "trial_moq": "1 piece",
+      "reference_url": "https://chinesecaraftermarket.com/product/geely-coolray-left-front-combination-led-7051022900/"
+    },
+    {
+      "oe_number": "7054024800, 8891790250",
+      "model": "Coolray",
+      "system": "Lighting Parts",
+      "part_name": "LED Daytime Running Light / DRL Lamp Pair (OE 7054024800 / 8891790250) for Geely Coolray",
+      "catalog_sku": "PB-ALI-1601924917232",
+      "trial_moq": "1 piece",
+      "reference_url": "https://chinesecaraftermarket.com/product/geely-coolray-led-drl-7054024800/"
+    },
+    {
+      "oe_number": "7057016100",
+      "model": "Coolray",
+      "system": "Lighting Parts",
+      "part_name": "Right-Hand Combination Rear/Head Lamp Assembly (OE 7057016100) for Geely Coolray",
+      "catalog_sku": "PB-ALI-1601005036888",
+      "trial_moq": "10 sets",
+      "reference_url": "https://chinesecaraftermarket.com/product/geely-coolray-right-hand-combination-rear-7057016100/"
+    },
+    {
+      "oe_number": "7057044500",
+      "model": "Coolray",
+      "system": "Lighting Parts",
+      "part_name": "LED Rear Tail Light Assembly (OE 7057044500) for Geely Coolray",
+      "catalog_sku": "PB-ALI-1602022238229",
+      "trial_moq": "1 piece",
+      "reference_url": "https://chinesecaraftermarket.com/product/geely-coolray-led-rear-tail-light-7057044500/"
+    },
+    {
+      "oe_number": "4017020500",
+      "model": "Coolray",
+      "system": "Suspension Parts",
+      "part_name": "Front Lower Suspension Control Arm Assembly (OE 4017020500) for Geely Coolray",
+      "catalog_sku": "PB-ALI-1601831273055",
+      "trial_moq": "2 pieces",
+      "reference_url": "https://chinesecaraftermarket.com/product/geely-coolray-front-lower-suspension-4017020500/"
+    },
+    {
+      "oe_number": "4017020700",
+      "model": "Coolray",
+      "system": "Suspension Parts",
+      "part_name": "Suspension Control Arm Assembly (OE 4017020700) for Geely Coolray",
+      "catalog_sku": "PB-ALI-1602013671375",
+      "trial_moq": "1 piece",
+      "reference_url": "https://chinesecaraftermarket.com/product/geely-coolray-suspension-control-arm-4017020700/"
+    },
+    {
+      "oe_number": "4017031500, 4017031400",
+      "model": "Coolray",
+      "system": "Suspension Parts",
+      "part_name": "Front Lower Suspension Control Arm Assembly (OE 4017031500) for Geely Coolray",
+      "catalog_sku": "PB-ALI-1601963420257",
+      "trial_moq": "1 piece",
+      "reference_url": "https://chinesecaraftermarket.com/product/geely-coolray-front-lower-suspension-4017031500/"
+    },
+    {
+      "oe_number": "6600001396",
+      "model": "Coolray",
+      "system": "Suspension Parts",
+      "part_name": "Suspension Control Arm Assembly (OE 6600001396) for Geely Coolray",
+      "catalog_sku": "PB-ALI-1601961683293",
+      "trial_moq": "50 pieces",
+      "reference_url": "https://chinesecaraftermarket.com/product/geely-coolray-suspension-control-arm-6600001396/"
+    },
+    {
+      "oe_number": "3500204N17768",
+      "model": "Jolion",
+      "system": "Braking Parts",
+      "part_name": "Front & Rear Brake Disc Rotor and Pad Service Kit (OE 3500204N17768) for Haval Jolion",
+      "catalog_sku": "PB-ALI-1601943124630",
+      "trial_moq": "2 pieces",
+      "reference_url": "https://chinesecaraftermarket.com/product/haval-jolion-front-rear-brake-disc-rotor-3500204n17768/"
+    },
+    {
+      "oe_number": "3501123XGW02A",
+      "model": "Jolion",
+      "system": "Braking Parts",
+      "part_name": "Front Ceramic Brake Pad Set (OE 3501123XGW02A) for Haval Jolion",
+      "catalog_sku": "PB-ALI-1601068802765",
+      "trial_moq": "10 sets",
+      "reference_url": "https://chinesecaraftermarket.com/product/haval-jolion-front-ceramic-brake-pads-3501123xgw02a/"
+    },
+    {
+      "oe_number": "3502126XGW02A",
+      "model": "Jolion",
+      "system": "Braking Parts",
+      "part_name": "Rear Brake Pad Set (OE 3502126XGW02A) for Haval Jolion",
+      "catalog_sku": "PB-ALI-1601073725916",
+      "trial_moq": "20 sets",
+      "reference_url": "https://chinesecaraftermarket.com/product/haval-jolion-rear-brake-pads-3502126xgw02a/"
+    },
+    {
+      "oe_number": "3502126XGW02A",
+      "model": "Jolion",
+      "system": "Braking Parts",
+      "part_name": "Front & Rear Brake Disc Rotor and Pad Service Kit (OE 3502126XGW02A) for Haval Jolion",
+      "catalog_sku": "PB-ALI-1602018532379",
+      "trial_moq": "2 sets",
+      "reference_url": "https://chinesecaraftermarket.com/product/haval-jolion-front-rear-brake-disc-rotor-3502126xgw02a/"
+    },
+    {
+      "oe_number": "3502735XGW01A",
+      "model": "Jolion",
+      "system": "Braking Parts",
+      "part_name": "Front & Rear Brake Disc Rotor and Pad Service Kit (OE 3502735XGW01A) for Haval Jolion",
+      "catalog_sku": "PB-ALI-1600938445482",
+      "trial_moq": "50 boxes",
+      "reference_url": "https://chinesecaraftermarket.com/product/haval-jolion-front-rear-brake-disc-rotor-3502735xgw01a/"
+    },
+    {
+      "oe_number": "2803102XST13B, 2803103XST13B",
+      "model": "Jolion",
+      "system": "Exterior & Body Parts",
+      "part_name": "Front Bumper End Cap Left&Right 2803102XST13B 2803103XST13B Front Bumper for Haval Jolion",
+      "catalog_sku": "PB-ALI-1601721535568",
+      "trial_moq": "2 pieces",
+      "reference_url": "https://chinesecaraftermarket.com/product/haval-jolion-front-bumper-end-cap-2803102xst13b/"
+    },
+    {
+      "oe_number": "2803105XST01A",
+      "model": "Jolion",
+      "system": "Exterior & Body Parts",
+      "part_name": "Front Bumper Cover (OE 2803105XST01A) for GWM Haval Jolion",
+      "catalog_sku": "PB-ALI-1601998506500",
+      "trial_moq": "1 piece",
+      "reference_url": "https://chinesecaraftermarket.com/product/haval-jolion-front-bumper-2803105xst01a/"
+    },
+    {
+      "oe_number": "2803131XST01A",
+      "model": "Jolion",
+      "system": "Exterior & Body Parts",
+      "part_name": "Black ABS Front Bumper Lower Grille (OE 2803131XST01A) for Haval Jolion",
+      "catalog_sku": "PB-ALI-1601932153783",
+      "trial_moq": "1 piece",
+      "reference_url": "https://chinesecaraftermarket.com/product/haval-jolion-black-bumper-grille-2803131xst01a/"
+    },
+    {
+      "oe_number": "2803131XST01A",
+      "model": "Jolion",
+      "system": "Exterior & Body Parts",
+      "part_name": "OEM-Spec Front Bumper Grille Assembly (OE 2803131XST01A) for Haval Jolion",
+      "catalog_sku": "PB-ALI-1600888831459",
+      "trial_moq": "1 box",
+      "reference_url": "https://chinesecaraftermarket.com/product/haval-jolion-bumper-grille-2803131xst01a/"
+    },
+    {
+      "oe_number": "2803131XST01A",
+      "model": "Jolion",
+      "system": "Exterior & Body Parts",
+      "part_name": "Front Bumper Lower Grille (OE 2803131XST01A) for Haval Jolion",
+      "catalog_sku": "PB-ALI-1601787508973",
+      "trial_moq": "1 piece",
+      "reference_url": "https://chinesecaraftermarket.com/product/haval-jolion-front-bumper-grille-2803131xst01a/"
+    },
+    {
+      "oe_number": "2803140XST01A",
+      "model": "Jolion",
+      "system": "Exterior & Body Parts",
+      "part_name": "Front Bumper Cover Assembly (OE 2803140XST01A) for GWM Haval Jolion",
+      "catalog_sku": "PB-ALI-1601937853059",
+      "trial_moq": "1 piece",
+      "reference_url": "https://chinesecaraftermarket.com/product/haval-jolion-front-bumper-2803140xst01a/"
+    },
+    {
+      "oe_number": "2803168XST01B",
+      "model": "Jolion",
+      "system": "Exterior & Body Parts",
+      "part_name": "Front Bumper Lower Section OE 2803168XST01B Front Lower Bumper Spoiler for Haval Jolion",
+      "catalog_sku": "PB-ALI-1601844762771",
+      "trial_moq": "1 piece",
+      "reference_url": "https://chinesecaraftermarket.com/product/haval-jolion-front-bumper-lower-section-2803168xst01b/"
+    },
+    {
+      "oe_number": "5174101XST01A",
+      "model": "Jolion",
+      "system": "Exterior & Body Parts",
+      "part_name": "5174101XST01A Front Bumper Lower Spoiler GWM for Haval Jolion",
+      "catalog_sku": "PB-ALI-1601692745744",
+      "trial_moq": "20 pieces",
+      "reference_url": "https://chinesecaraftermarket.com/product/haval-jolion-5174101xst01a-front-bumper-lower/"
+    },
+    {
+      "oe_number": "5174101XST01A",
+      "model": "Jolion",
+      "system": "Exterior & Body Parts",
+      "part_name": "the GWM Great Wall Front Bumper Lower Spoiler 5174101XST01A for Haval Jolion",
+      "catalog_sku": "PB-ALI-1601255171962",
+      "trial_moq": "4 pieces",
+      "reference_url": "https://chinesecaraftermarket.com/product/haval-jolion-gwm-great-wall-front-5174101xst01a/"
+    },
+    {
+      "oe_number": "5509132XST01A",
+      "model": "Jolion",
+      "system": "Exterior & Body Parts",
+      "part_name": "Front Radiator Upper Grille Assembly (OE 5509132XST01A) for Haval Jolion",
+      "catalog_sku": "PB-ALI-1601878982348",
+      "trial_moq": "2 pieces",
+      "reference_url": "https://chinesecaraftermarket.com/product/haval-jolion-front-radiator-upper-grille-5509132xst01a/"
+    },
+    {
+      "oe_number": "5509180XST01A",
+      "model": "Jolion",
+      "system": "Exterior & Body Parts",
+      "part_name": "OEM Front Grille & Radiator Cover with ABS Air Damper (OE 5509180XST01A) for Haval Jolion",
+      "catalog_sku": "PB-ALI-1601459761328",
+      "trial_moq": "5 pieces",
+      "reference_url": "https://chinesecaraftermarket.com/product/haval-jolion-oem-5509180xst01a-front-grille/"
+    },
+    {
+      "oe_number": "5509210XST01A",
+      "model": "Jolion",
+      "system": "Exterior & Body Parts",
+      "part_name": "Front Bumper Full Horizontal Slat Radiator Grille OE 5509210XST01A for Haval Jolion",
+      "catalog_sku": "PB-ALI-1601979286729",
+      "trial_moq": "1 piece",
+      "reference_url": "https://chinesecaraftermarket.com/product/haval-jolion-front-bumper-horizontal-5509210xst01a/"
+    },
+    {
+      "oe_number": "5614100XST01A",
+      "model": "Jolion",
+      "system": "Exterior & Body Parts",
+      "part_name": "Rear Spoiler Assembly Great Wall 5614100XST01A for Haval Jolion",
+      "catalog_sku": "PB-ALI-1601447955568",
+      "trial_moq": "5 pieces",
+      "reference_url": "https://chinesecaraftermarket.com/product/haval-jolion-rear-spoiler-assembly-great-5614100xst01a/"
+    },
+    {
+      "oe_number": "6013046200",
+      "model": "Jolion",
+      "system": "Exterior & Body Parts",
+      "part_name": "GWM Chitu Front Bumper Air Intake Grille Cooling Ventilation Net (OE 6013046200) for Haval Jolion",
+      "catalog_sku": "PB-ALI-1601366028026",
+      "trial_moq": "1 piece",
+      "reference_url": "https://chinesecaraftermarket.com/product/haval-jolion-gwm-chitu-front-bumper-6013046200/"
+    },
+    {
+      "oe_number": "8202700XST01A, 8202800XST01A",
+      "model": "Jolion",
+      "system": "Exterior & Body Parts",
+      "part_name": "10+1 Wire Power Side Rearview Mirror (OE 8202700XST01A / 8202800XST01A) for Haval Jolion",
+      "catalog_sku": "PB-ALI-1601911105020",
+      "trial_moq": "1 piece",
+      "reference_url": "https://chinesecaraftermarket.com/product/haval-jolion-wire-power-side-mirror-8202700xst01a/"
+    },
+    {
+      "oe_number": "1109104XGW02A",
+      "model": "Jolion",
+      "system": "Filters",
+      "part_name": "OEM-Spec Cabin Air Conditioning Filter (OE 1109104XGW02A) for Haval Jolion",
+      "catalog_sku": "PB-ALI-1601739340383",
+      "trial_moq": "100 pieces",
+      "reference_url": "https://chinesecaraftermarket.com/product/haval-jolion-cabin-filter-1109104xgw02a/"
+    },
+    {
+      "oe_number": "1109104XGW02A, AN1217",
+      "model": "Jolion",
+      "system": "Filters",
+      "part_name": "OEM-Spec Engine Air Filter Element (OE 1109104XGW02A) for Haval Jolion",
+      "catalog_sku": "PB-ALI-1602011638382",
+      "trial_moq": "10 pieces",
+      "reference_url": "https://chinesecaraftermarket.com/product/haval-jolion-air-filter-1109104xgw02a/"
+    },
+    {
+      "oe_number": "8100422XNZ01A, 8104400XKY28A, 8104400XKZ96A, MT-8102C",
+      "model": "Jolion",
+      "system": "Filters",
+      "part_name": "OEM-Spec Cabin Air Conditioning Filter (OE 8100422XNZ01A) for Haval Jolion",
+      "catalog_sku": "PB-ALI-1601898643849",
+      "trial_moq": "20 pieces",
+      "reference_url": "https://chinesecaraftermarket.com/product/haval-jolion-cabin-filter-8100422xnz01a/"
+    },
+    {
+      "oe_number": "8104400XKY288",
+      "model": "Jolion",
+      "system": "Filters",
+      "part_name": "Activated Carbon Cabin A/C Air Filter (OE 8104400XKY288) for Haval Jolion",
+      "catalog_sku": "PB-ALI-1602017718357",
+      "trial_moq": "100 pieces",
+      "reference_url": "https://chinesecaraftermarket.com/product/haval-jolion-activated-carbon-cabin-c-8104400xky288/"
+    },
+    {
+      "oe_number": "8104400XKZ96A",
+      "model": "Jolion",
+      "system": "Filters",
+      "part_name": "Activated Carbon Cabin A/C Air Filter (OE 8104400XKZ96A) for Haval Jolion",
+      "catalog_sku": "PB-ALI-1601445356394",
+      "trial_moq": "5 pieces",
+      "reference_url": "https://chinesecaraftermarket.com/product/haval-jolion-activated-carbon-cabin-c-8104400xkz96a/"
+    },
+    {
+      "oe_number": "8104400XKZ96A, 8104400XKY28A, 8104400XKY28B",
+      "model": "Jolion",
+      "system": "Filters",
+      "part_name": "OEM-Spec Cabin Air Conditioning Filter (OE 8104400XKZ96A) for Haval Jolion",
+      "catalog_sku": "PB-ALI-1601909029286",
+      "trial_moq": "10 pieces",
+      "reference_url": "https://chinesecaraftermarket.com/product/haval-jolion-cabin-filter-8104400xkz96a/"
+    },
+    {
+      "oe_number": "CC-C068-2",
+      "model": "Jolion",
+      "system": "Filters",
+      "part_name": "OEM-Spec Cabin Air Conditioning Filter (OE CC-C068-2) for Haval Jolion",
+      "catalog_sku": "PB-ALI-1601567239310",
+      "trial_moq": "100 pieces",
+      "reference_url": "https://chinesecaraftermarket.com/product/haval-jolion-cabin-filter-cc-c068-2/"
+    },
+    {
+      "oe_number": "4121104XST01A, 4121105XST01A",
+      "model": "Jolion",
+      "system": "Lighting Parts",
+      "part_name": "LED Front Headlight Assembly Pair (OE 4121104XST01A / 4121105XST01A) for Haval Jolion",
+      "catalog_sku": "PB-ALI-1601843030633",
+      "trial_moq": "1 piece",
+      "reference_url": "https://chinesecaraftermarket.com/product/haval-jolion-led-front-headlight-4121104xst01a/"
+    },
+    {
+      "oe_number": "2904101XGW02A, 2904102XGW02A",
+      "model": "Jolion",
+      "system": "Suspension Parts",
+      "part_name": "Front Lower Suspension Control Arm Assembly (OE 2904101XGW02A) for Haval Jolion",
+      "catalog_sku": "PB-ALI-1601872319327",
+      "trial_moq": "1 piece",
+      "reference_url": "https://chinesecaraftermarket.com/product/haval-jolion-front-lower-suspension-2904101xgw02a/"
+    },
+    {
+      "oe_number": "2904117XGW02A, 2904118XGW02A",
+      "model": "Jolion",
+      "system": "Suspension Parts",
+      "part_name": "Front Lower Suspension Control Arm Assembly (OE 2904117XGW02A) for Haval Jolion",
+      "catalog_sku": "PB-ALI-1601424088673",
+      "trial_moq": "1 piece",
+      "reference_url": "https://chinesecaraftermarket.com/product/haval-jolion-front-lower-suspension-2904117xgw02a/"
+    },
+    {
+      "oe_number": "2904118XGW02A",
+      "model": "Jolion",
+      "system": "Suspension Parts",
+      "part_name": "Front Lower Suspension Control Arm Assembly (OE 2904118XGW02A) for Haval Jolion",
+      "catalog_sku": "PB-ALI-1600900594829",
+      "trial_moq": "10 pieces",
+      "reference_url": "https://chinesecaraftermarket.com/product/haval-jolion-front-lower-suspension-2904118xgw02a/"
+    },
+    {
+      "oe_number": "3540120XGW02A",
+      "model": "Jolion",
+      "system": "Suspension Parts",
+      "part_name": "Suspension Control Arm Assembly (OE 3540120XGW02A) for Haval Jolion",
+      "catalog_sku": "PB-ALI-1600975333719",
+      "trial_moq": "2 pieces",
+      "reference_url": "https://chinesecaraftermarket.com/product/haval-jolion-suspension-control-arm-3540120xgw02a/"
+    },
+    {
+      "oe_number": "13163781-00",
+      "model": "Seal EV",
+      "system": "Braking Parts",
+      "part_name": "Front Brake Pad Set (OE 13163781-00) for BYD Seal EV",
+      "catalog_sku": "PB-ALI-1601982369767",
+      "trial_moq": "5 pieces",
+      "reference_url": "https://chinesecaraftermarket.com/product/byd-seal-front-brake-pads-13163781-00/"
+    },
+    {
+      "oe_number": "ED018-2126040",
+      "model": "Seal EV",
+      "system": "EV Accessories",
+      "part_name": "Mode 2 Portable EV Charging Cable (OE ED018-2126040) for BYD Seal EV",
+      "catalog_sku": "PB-ALI-1601909132563",
+      "trial_moq": "1 piece",
+      "reference_url": "https://chinesecaraftermarket.com/product/byd-seal-mode-portable-charging-cable-ed018-2126040/"
+    },
+    {
+      "oe_number": "13583183-00",
+      "model": "Seal EV",
+      "system": "Exterior & Body Parts",
+      "part_name": "Gloss Black Front Splitter & Skirt Body Kit (OE 13583183-00) for BYD Seal EV",
+      "catalog_sku": "PB-ALI-10000020096300",
+      "trial_moq": "1 set",
+      "reference_url": "https://chinesecaraftermarket.com/product/byd-seal-gloss-black-front-splitter-13583183-00/"
+    },
+    {
+      "oe_number": "12724140-00",
+      "model": "Seal EV",
+      "system": "Filters",
+      "part_name": "PM2.5 HEPA Activated Carbon Cabin Air Filter (OE 12724140-00) for BYD Seal EV",
+      "catalog_sku": "PB-ALI-1601736769065",
+      "trial_moq": "100 pieces",
+      "reference_url": "https://chinesecaraftermarket.com/product/byd-seal-pm2-hepa-activated-carbon-12724140-00/"
+    },
+    {
+      "oe_number": "1297584100, 1303389500, CC-C243, HAD8121211",
+      "model": "Seal EV",
+      "system": "Filters",
+      "part_name": "OEM-Spec Cabin Air Conditioning Filter (OE 1297584100) for BYD Seal EV",
+      "catalog_sku": "PB-ALI-1601592292073",
+      "trial_moq": "100 pieces",
+      "reference_url": "https://chinesecaraftermarket.com/product/byd-seal-cabin-filter-1297584100/"
+    },
+    {
+      "oe_number": "13163496-00",
+      "model": "Seal EV",
+      "system": "Filters",
+      "part_name": "Activated Carbon Cabin A/C Air Filter (OE 13163496-00) for BYD Seal EV",
+      "catalog_sku": "PB-ALI-1602003341524",
+      "trial_moq": "1 piece",
+      "reference_url": "https://chinesecaraftermarket.com/product/byd-seal-activated-carbon-cabin-c-13163496-00/"
+    },
+    {
+      "oe_number": "13847900-00",
+      "model": "Seal EV",
+      "system": "Filters",
+      "part_name": "3-Piece Maintenance Filter Set (Air, Cabin & Oil) (OE 13847900-00) for BYD Seal DM-i / PHEV",
+      "catalog_sku": "PB-ALI-1602021535823",
+      "trial_moq": "2 pieces",
+      "reference_url": "https://chinesecaraftermarket.com/product/byd-seal-maintenance-filter-air-cabin-13847900-00/"
+    },
+    {
+      "oe_number": "165837500A",
+      "model": "Seal EV",
+      "system": "Filters",
+      "part_name": "Activated Carbon Cabin A/C Air Filter (OE 165837500A) for BYD Seal EV",
+      "catalog_sku": "PB-ALI-1602010952748",
+      "trial_moq": "1 piece",
+      "reference_url": "https://chinesecaraftermarket.com/product/byd-seal-activated-carbon-cabin-c-165837500a/"
+    },
+    {
+      "oe_number": "HAD-8121211E97, 13033895-00",
+      "model": "Seal EV",
+      "system": "Filters",
+      "part_name": "OEM-Spec Cabin Air Conditioning Filter (OE HAD-8121211E97) for BYD Seal EV",
+      "catalog_sku": "PB-ALI-1601874007091",
+      "trial_moq": "1 piece",
+      "reference_url": "https://chinesecaraftermarket.com/product/byd-seal-cabin-filter-had-8121211e97/"
+    },
+    {
+      "oe_number": "SA2FC-8121211E, 13332411-00",
+      "model": "Seal EV",
+      "system": "Filters",
+      "part_name": "OEM-Spec Cabin Air Conditioning Filter (OE SA2FC-8121211E) for BYD Seal EV",
+      "catalog_sku": "PB-ALI-1602010236927",
+      "trial_moq": "1 piece",
+      "reference_url": "https://chinesecaraftermarket.com/product/byd-seal-cabin-filter-sa2fc-8121211e/"
+    },
+    {
+      "oe_number": "TA40-1109210, 15876309-00",
+      "model": "Seal EV",
+      "system": "Filters",
+      "part_name": "OEM-Spec Engine Air Filter Element (OE TA40-1109210) for BYD Seal EV",
+      "catalog_sku": "PB-ALI-1601752893336",
+      "trial_moq": "1 piece",
+      "reference_url": "https://chinesecaraftermarket.com/product/byd-seal-air-filter-ta40-1109210/"
+    },
+    {
+      "oe_number": "EKEA-4121010G, EKEA-4121020G",
+      "model": "Seal EV",
+      "system": "Lighting Parts",
+      "part_name": "LED Headlight Assembly Pair (EKEA-4121010G / EKEA-4121020G) for BYD Seal EV",
+      "catalog_sku": "PB-ALI-1601922410793",
+      "trial_moq": "2 pieces",
+      "reference_url": "https://chinesecaraftermarket.com/product/byd-seal-led-headlight-ekea-4121010g/"
+    },
+    {
+      "oe_number": "1489702400",
+      "model": "Seal EV",
+      "system": "Suspension Parts",
+      "part_name": "Front Lower Suspension Control Arm Assembly (OE 1489702400) for BYD Seal EV",
+      "catalog_sku": "PB-ALI-1601912152167",
+      "trial_moq": "5 pieces",
+      "reference_url": "https://chinesecaraftermarket.com/product/byd-seal-front-lower-suspension-control-arm-1489702400/"
+    },
+    {
+      "oe_number": "EM2E-2904010, EQ2A-2904010",
+      "model": "Seal EV",
+      "system": "Suspension Parts",
+      "part_name": "Front Lower Suspension Control Arm Assembly (OE EM2E-2904010) for BYD Seal EV",
+      "catalog_sku": "PB-ALI-1601860129411",
+      "trial_moq": "1 set",
+      "reference_url": "https://chinesecaraftermarket.com/product/byd-seal-front-lower-suspension-em2e-2904010/"
+    },
+    {
+      "oe_number": "UKEA-5401840",
+      "model": "Sealion 7",
+      "system": "EV Accessories",
+      "part_name": "OEM AC/DC Charging Port Socket (OE UKEA-5401840) for BYD Sealion 7",
+      "catalog_sku": "PB-ALI-1601772489420",
+      "trial_moq": "10 bags",
+      "reference_url": "https://chinesecaraftermarket.com/product/byd-sealion-7-charging-port-ukea-5401840/"
+    }
+  ]
+}
